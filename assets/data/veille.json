@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:19:17Z",
+  "updated": "2026-11-29T20:27:28Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -34,7 +34,7 @@
     {
       "source": "BleepingComputer",
       "ok": true,
-      "items": 13
+      "items": 14
     },
     {
       "source": "The Hacker News",
@@ -43,6 +43,42 @@
     }
   ],
   "items": [
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "date": "2026-11-29T15:16:42Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/newbalance.jpg"
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "date": "2026-11-29T14:20:29Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly cred…",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/posts/2026/11/26/webz-dark-web-monitoring-apis-v2.jpg"
+    },
+    {
+      "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+      "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+      "date": "2026-11-29T13:15:25Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/azure-api-management-classic-faille-secrets-hibp.png"
+    },
     {
       "title": "College Board confirms data breach after unauthorized password changes",
       "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -520,16 +556,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1600/cacti.png"
     },
     {
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "date": "2026-11-26T21:06:22Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "themes": [],
-      "image": "https://www.bleepstatic.com/content/hl-images/2023/04/11/OpenAI-headpic.jpg"
-    },
-    {
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
       "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
       "date": "2026-11-26T19:39:57Z",
@@ -780,18 +806,6 @@
         "systemes"
       ],
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/cyberattaque-1password-github.png"
-    },
-    {
-      "title": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-      "link": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-      "date": "2026-11-26T05:17:49Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification su…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/echec-authentification-ntlm-proxy-sso.png"
     },
     {
       "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
