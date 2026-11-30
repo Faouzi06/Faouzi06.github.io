@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:27:28Z",
+  "updated": "2026-11-30T08:09:52Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -43,6 +43,101 @@
     }
   ],
   "items": [
+    {
+      "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
+      "date": "2026-11-30T08:00:00Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient toutefois…",
+      "themes": [],
+      "image": "https://cdn.overlord.media/cybersecurity_act_ue_chine_pays_risque_322a3df680.jpg"
+    },
+    {
+      "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+      "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+      "date": "2026-11-30T07:44:14Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles atta…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/rsa-casse-ia-rumeurs-cirg-cryptographie.png"
+    },
+    {
+      "title": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+      "date": "2026-11-30T07:30:00Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il es…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://cdn.overlord.media/artex_ia_agentique_cyberattaques_1d86238064.webp"
+    },
+    {
+      "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+      "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+      "date": "2026-11-30T07:20:04Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des comman…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/4http2shell-cacti-faille-zero-day.png"
+    },
+    {
+      "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+      "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+      "date": "2026-11-30T06:27:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pi…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/wp-rocket-cve-2026-125812-faille.png"
+    },
+    {
+      "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+      "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+      "date": "2026-11-30T06:02:58Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque a…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/pcloud-pass-cyberattaque-novembre-2026.png"
+    },
+    {
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "date": "2026-11-30T05:46:07Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerabi…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg"
+    },
+    {
+      "title": "Windows Server 2028 mettra l'accent sur la résilience, l'IA et la sécurité",
+      "link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
+      "date": "2026-11-29T22:14:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Microsoft vient d’officialiser les pré-versions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des prin…",
+      "themes": [
+        "systemes",
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/hero-SatyaNadella-2026.jpg"
+    },
     {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -603,31 +698,6 @@
       "image": "https://cdn.overlord.media/META_d799bbf90d.jpeg"
     },
     {
-      "title": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-      "link": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-      "date": "2026-11-26T16:14:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Uni…",
-      "themes": [
-        "vulnerabilites",
-        "reseau"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/navires-pirates-iran-fortigate.png"
-    },
-    {
-      "title": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
-      "link": "https://www.it-connect.fr/fifa-cyberattaque-handsome-boy-hacking-club-fuite-donnees/",
-      "date": "2026-11-26T15:22:58Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "La FIFA confirme un vol de données personnelles et professionnelles, revendiqué par le Handsome Boy Hacking Club : voici ce que l'on sait. Le post La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données…",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/fuite-de-donnees-fifa-novembre-2026.jpg"
-    },
-    {
       "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
       "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
       "date": "2026-11-26T15:13:41Z",
@@ -728,18 +798,6 @@
       "image": "https://cdn.overlord.media/1password_intrusion_compte_github_donnees_clients_5fd5360941.webp"
     },
     {
-      "title": "Claude : les artefacts peuvent désormais être installés comme des applications sur Windows et Mac",
-      "link": "https://www.it-connect.fr/claude-artefacts-applications-mac-windows/",
-      "date": "2026-11-26T08:29:23Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Anthropic lance Install as app : les artefacts de Claude s'installent comme des applications Mac et Windows, avec un accès complet possible à l'ordinateur. Le post Claude : les artefacts peuvent désormais être installés comme des applicatio…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/Claude-install-as-app-novembre-2026.jpg"
-    },
-    {
       "title": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/de-faux-tests-de-recrutement-ciblent-les-developpeurs-net-via-nuget",
       "date": "2026-11-26T08:15:00Z",
@@ -794,18 +852,6 @@
         "vulnerabilites"
       ],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht82Zul6A6D_rTYZuOr0QQWkA4p8kQXRI-4qAYhdGBdTR0ZNzlHkHCiz3eSv5wm9Gq1rADX0CIEBUu08HBUbWd4fVKtL6f7UrWcaa_nVetYt0DyPj2-f_yM80HEIUbuy57mpftPYHHp1FKCNXvkDnFtsj-V5PWGUvWiNL38OKY3EIKUwKHuoKsIc4oSXeC/s1600/mitel.jpg"
-    },
-    {
-      "title": "Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ?",
-      "link": "https://www.it-connect.fr/cyberattaque-1password-novembre-2026/",
-      "date": "2026-11-26T05:51:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "1Password confirme une cyberattaque : des données clients volées sur des serveurs suite à la compromission du compte GitHub d'un salarié. Le post Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ? a été publié sur I…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/cyberattaque-1password-github.png"
     },
     {
       "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
@@ -957,19 +1003,6 @@
       "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/mental-health-anxiety-panic-terovesalainen-adobe.jpg"
     },
     {
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "date": "2026-11-25T09:06:59Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBxy4VIOekOumZfm8RElWJl6ZTKoIJ1QLc3U7ynLQ8p9PCqm_kYX1T-akwbZwbthTYcNwfVW-aWbRB4wIkvbUeM_gvQmnw8EH-hpY0542jCwFUAaI2mNEXGE3dct9K4JKFURV1smdERZlx4tV1zCy3AbS_NwF4o926_KSW-OKMPfDXT2gWbbZ4lKjFm6Y/s1600/hex-hack.jpg"
-    },
-    {
       "title": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
       "link": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
       "date": "2026-11-25T07:40:26Z",
@@ -1038,6 +1071,18 @@
       "image": ""
     },
     {
+      "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
+      "date": "2026-11-25T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
       "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
       "date": "2026-11-25T00:00:00Z",
@@ -1087,18 +1132,6 @@
       "image": ""
     },
     {
-      "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
-      "date": "2026-11-25T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
       "title": "IA : tout savoir sur l’émergence des modèles de décision",
       "link": "https://www.lemagit.fr/conseil/IA-tout-savoir-sur-lemergence-des-modeles-de-decision",
       "date": "2026-11-24T13:55:00Z",
@@ -1109,18 +1142,6 @@
         "ia"
       ],
       "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/Looking-ahead-decisions-choices-Bokul-Creatives-adobe.jpg"
-    },
-    {
-      "title": "Stockage : Huawei propose disponibilité et fonctions inédites pour l’IA",
-      "link": "https://www.lemagit.fr/actualites/366655497/Stockage-Huawei-propose-disponibilite-et-fonctions-inedites-pour-lIA",
-      "date": "2026-11-24T12:53:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Huawei lance en Europe les configurations OceanStor A800 « AI Data Platform », « AI Data Lake » et M900 « Context Memory Storage », précédemment dévoilées en Chine. Elles ont vocation à apporter aux entreprises de toutes tailles des caracté…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Hero-Huawei-JeffWu.jpg"
     },
     {
       "title": "Cybersécurité : des failles Bluetooth permettent de contrôler à distance les freins de remorques",
@@ -1157,49 +1178,12 @@
       "image": "https://www.cybermalveillance.gouv.fr/medias/2026/11/2026CollTerr.jpg"
     },
     {
-      "title": "Règlementation : les entreprises doivent intégrer les contraintes dès la conception de leurs systèmes IT",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/reglementation-les-entreprises-doivent-integrer-les-contraintes-des-la-conception-de-leurs-systemes-it",
-      "date": "2026-11-24T09:30:57Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Avec l'accumulation des réglementations européennes, de l'IA Act à NIS 2 en passant par le RGPD et DORA, la conformité devient un enjeu structurant pour les directions IT. Lors d'une conférence organisée au TechShow Paris le 18 novembre, tr…",
-      "themes": [
-        "ia",
-        "donnees"
-      ],
-      "image": "https://cdn.overlord.media/Sans_titre_24_novembre_2026_a_10_21_46_37c54b8ac3.png"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-      "date": "2026-11-24T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à dista…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
       "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
       "date": "2026-11-24T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-      "date": "2026-11-24T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1218,12 +1202,36 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
+      "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
       "date": "2026-11-24T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
+      "date": "2026-11-24T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à dista…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
+      "date": "2026-11-24T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1242,12 +1250,12 @@
       "image": ""
     },
     {
-      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
+      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
       "date": "2026-11-24T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1274,18 +1282,6 @@
         "ia"
       ],
       "image": "https://www.zataz.com/wp-content/uploads/cerveau_livre_poney.jpg"
-    },
-    {
-      "title": "Cyberattaque : la Banque Delubac & Cie déjoue une tentative de fraude mais subit une fuite de données",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-banque-delubac-cie-dejoue-une-tentative-de-fraude-mais-subit-une-fuite-de-donnees",
-      "date": "2026-11-23T11:16:34Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "La Banque Delubac & Cie a été victime d'une intrusion dans ses systèmes d'information, détectée le vendredi 20 novembre. Selon l'établissement ardéchois, les attaquants ont tenté de réaliser des opérations financières frauduleuses, sans y p…",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://cdn.overlord.media/pexels_ann_hannes_45017_38486957_3604771878.jpg"
     },
     {
       "title": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
@@ -1344,6 +1340,42 @@
       "image": "https://www.zataz.com/wp-content/uploads/blackhatsector_hack.jpg"
     },
     {
+      "title": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
+      "date": "2026-11-23T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
+      "date": "2026-11-23T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confi…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
+      "date": "2026-11-23T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
       "title": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
       "date": "2026-11-23T00:00:00Z",
@@ -1365,42 +1397,6 @@
       "themes": [
         "vulnerabilites",
         "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-      "date": "2026-11-23T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-      "date": "2026-11-23T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-      "date": "2026-11-23T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confi…",
-      "themes": [
-        "vulnerabilites"
       ],
       "image": ""
     },
