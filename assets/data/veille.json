@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:56:02Z",
+  "updated": "2026-12-08T18:14:30Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -24,7 +24,7 @@
     {
       "source": "IT-Connect",
       "ok": true,
-      "items": 15
+      "items": 14
     },
     {
       "source": "ZATAZ",
@@ -43,6 +43,369 @@
     }
   ],
   "items": [
+    {
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "date": "2026-12-08T16:41:24Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/nestle-header.jpg"
+    },
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "date": "2026-12-08T15:01:11Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their im…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/shield-zero-day.jpg"
+    },
+    {
+      "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+      "date": "2026-12-08T14:47:50Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait pas…",
+      "themes": [
+        "vulnerabilites",
+        "ia"
+      ],
+      "image": "https://cdn.overlord.media/cryptographie_ia_informatique_classique_quantique_17a3e6af34.jpg"
+    },
+    {
+      "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
+      "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
+      "date": "2026-12-08T12:26:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs a été…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/nhn-cloud-piratage-pilotes-nvidia.jpg"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "date": "2026-12-08T11:39:46Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defend…",
+      "themes": [
+        "vulnerabilites",
+        "ia"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png"
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "date": "2026-12-08T11:35:20Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/CISA.jpg"
+    },
+    {
+      "title": "Dossier : l’offensive d’AMD pour s’imposer dans les infrastructures d’IA",
+      "link": "https://www.lemagit.fr/essentialguide/Dossier-loffensive-dAMD-pour-simposer-dans-les-infrastructures-dIA",
+      "date": "2026-12-08T11:33:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Avec l’Epyc 9006, le GPU MI455X, les baies Helios et Helion, le rachat de Taalas et des accords avec Anthropic et HPE, AMD veut vendre des infrastructures d’IA plus complètes. Ses résultats dépassent ceux d’Intel dans les offres datacenters…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Hero-AMD-Epyc9006.jpg"
+    },
+    {
+      "title": "AWS : « Nous revendiquons d’avoir l’offre de puces IA la plus adaptée à la demande »",
+      "link": "https://www.lemagit.fr/actualites/366655719/AWS-Nous-revendiquons-davoir-loffre-de-puces-IA-la-plus-adaptee-a-la-demande",
+      "date": "2026-12-08T11:29:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "L’hyperscaler annonce déployer des services d’IA plus rentables sur ses accélérateurs maison, mais s’engage en même temps à acheter 2 millions de GPU Nvidia d’ici à fin 2028. Et contre toute attente, il va aussi vendre ses propres serveurs…",
+      "themes": [
+        "systemes",
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/hero-AWS-NafeaBshara.jpg"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "date": "2026-12-08T11:20:18Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE…",
+      "themes": [
+        "systemes"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png"
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "date": "2026-12-08T10:49:13Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction o…",
+      "themes": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png"
+    },
+    {
+      "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+      "date": "2026-12-08T10:09:28Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs,…",
+      "themes": [
+        "vulnerabilites",
+        "ia"
+      ],
+      "image": "https://cdn.overlord.media/Previsions_cybersecurite_et_identite_2027_1a05cc7905.png"
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "date": "2026-12-08T09:57:06Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/Australia_Post.jpg"
+    },
+    {
+      "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+      "date": "2026-12-08T09:43:14Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le dév…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://cdn.overlord.media/dan_nelson_Av_SF_Pw5_Tp68_unsplash_3324403055.jpg"
+    },
+    {
+      "title": "ibou : le moteur de recherche français et souverain ouvre à tous",
+      "link": "https://www.it-connect.fr/ibou-moteur-recherche-francais/",
+      "date": "2026-12-08T09:39:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Soutenu par Xavier Niel, ibou, le moteur de recherche français, est ouvert à tous avec son propre index du Web. Assez complet pour se passer de Google ? Le post ibou : le moteur de recherche français et souverain ouvre à tous a été publié s…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/ibou-moteur-recherche-francais.jpg"
+    },
+    {
+      "title": "Des identifiants Azure API Management dérobés",
+      "link": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
+      "date": "2026-12-08T09:15:09Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "Une faille exploitée dans Azure API Management a exposé des identifiants.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.zataz.com/wp-content/uploads/azure_api_leak.jpg"
+    },
+    {
+      "title": "NRG Energy divulgue un vol de données clients",
+      "link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
+      "date": "2026-12-08T09:00:10Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles.",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.zataz.com/wp-content/uploads/NRG_leak.jpg"
+    },
+    {
+      "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
+      "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
+      "date": "2026-12-08T08:58:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware a…",
+      "themes": [
+        "systemes"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/gskill-site-pirate-logiciel-rgb.jpg"
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "date": "2026-12-08T08:48:17Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own…",
+      "themes": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "date": "2026-12-08T08:38:40Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Woolworths.jpg"
+    },
+    {
+      "title": "LG Energy Solution relance ses usines après une attaque",
+      "link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
+      "date": "2026-12-08T08:37:35Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
+      "themes": [],
+      "image": "https://www.zataz.com/wp-content/uploads/LG_energy_hack.jpg"
+    },
+    {
+      "title": "Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés !",
+      "link": "https://www.it-connect.fr/firefox-162-import-arc-nouveautes/",
+      "date": "2026-12-08T08:14:46Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Firefox 162 importe les Spaces et favoris d'Arc à deux semaines de sa fermeture, et renforce l'anti-fingerprinting sur Android. Voici l'essentiel à savoir. Le post Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Déc…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/firefox-162-import-arc.jpg"
+    },
+    {
+      "title": "Des failles dans des pilotes NVIDIA secondent des pirates",
+      "link": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
+      "date": "2026-12-08T08:14:16Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.zataz.com/wp-content/uploads/nvidia_oday.jpg"
+    },
+    {
+      "title": "Quand l’IA s’attaque aux retraités",
+      "link": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
+      "date": "2026-12-08T08:05:53Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes.",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.zataz.com/wp-content/uploads/ia_retraite_asso.jpg"
+    },
+    {
+      "title": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
+      "link": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/",
+      "date": "2026-12-08T08:00:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger so…",
+      "themes": [
+        "systemes"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/tuto-installation-nextcloud.jpg"
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "date": "2026-12-08T07:44:42Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" Wha…",
+      "themes": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"
+    },
+    {
+      "title": "Godfather Tech, la fraude bancaire sur Android",
+      "link": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
+      "date": "2026-12-08T07:43:39Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
+      "themes": [],
+      "image": "https://www.zataz.com/wp-content/uploads/GodFather.jpg"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "date": "2026-12-08T07:36:09Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "themes": [
+        "systemes",
+        "ia"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/Fortra.jpg"
+    },
+    {
+      "title": "Des domaines suspects imitent des sites éducatifs",
+      "link": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
+      "date": "2026-12-08T07:13:33Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
+      "themes": [],
+      "image": "https://www.zataz.com/wp-content/uploads/domaines_univ.jpg"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "date": "2026-12-08T06:10:57Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnera…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
+    },
+    {
+      "title": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
+      "link": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/",
+      "date": "2026-12-08T06:00:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender. Le post Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Window…",
+      "themes": [
+        "systemes",
+        "ia"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/microsoft-ignite-2026-agents-ia-windows.jpg"
+    },
+    {
+      "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
+      "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
+      "date": "2026-12-08T05:20:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette f…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/telegram-faille-message-vocal-ffmpeg.jpg"
+    },
     {
       "title": "AARP takes systems offline over AI-related security concerns",
       "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
@@ -204,12 +567,12 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/doordash.jpg"
     },
     {
-      "title": "SEVA : Démantèlement d'un service de blanchiment de crypto-actifs",
+      "title": "SEVA : Démantèlement d’un service de blanchiment de cryptoactifs",
       "link": "https://www.lemagit.fr/actualites/366655705/SEVA-Demantelement-dun-service-de-blanchiment-de-crypto-actifs",
       "date": "2026-12-07T14:02:00Z",
       "source": "LeMagIT",
       "lang": "fr",
-      "summary": "Les autorités allemandes ont mis un terme aux activité de Seva, une plateforme de blanchiment de crypto-actifs. Elle a notamment été utilisée pour couper la trace d'activités liées aux enseignes Conti et Rhysida.",
+      "summary": "Les autorités allemandes ont mis un terme aux activités de Seva, une plateforme de blanchiment de cryptoactifs. Elle a notamment été utilisée pour couper la trace d’activités liées aux enseignes Conti et Rhysida.",
       "themes": [],
       "image": "https://www.lemagit.fr/visuals/ComputerWeekly/Hero Images/hand-sanitiser-office-safety-health-JoPanuwatD-adobe.jpg"
     },
@@ -237,12 +600,12 @@
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/wireshark-5-0-capture-processus.jpg"
     },
     {
-      "title": "L'avènement de la station de travail IA",
+      "title": "L’avènement de la station de travail IA",
       "link": "https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA",
       "date": "2026-12-07T13:29:00Z",
       "source": "LeMagIT",
       "lang": "fr",
-      "summary": "Faut-il transformer le poste de travail de chaque collaborateur en plateforme d'inférence IA, ou les services cloud resteront-ils privilégiés pour certains usages ?",
+      "summary": "Faut-il transformer le poste de travail de chaque collaborateur en plateforme d’inférence IA, ou les services cloud resteront-ils privilégiés pour certains usages ?",
       "themes": [
         "ia"
       ],
@@ -296,12 +659,12 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png"
     },
     {
-      "title": "Adopt AI : L'industrialisation de l'IA agentique pousse les entreprises à revoir leurs processus",
+      "title": "Adopt AI : l’industrialisation de l’IA agentique pousse les entreprises à revoir leurs processus",
       "link": "https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus",
       "date": "2026-12-07T12:54:00Z",
       "source": "LeMagIT",
       "lang": "fr",
-      "summary": "Pour tirer réellement parti des agents IA, les grands groupes qui s’exprimaient lors d’Adopt AI, les 3 et 4 décembre 2026 au Grand Palais, se concentrent désormais sur la refonte de leurs processus.",
+      "summary": "Pour tirer réellement parti des agents IA, les grands groupes qui s’exprimaient, lors d’Adopt AI, les 3 et 4 décembre 2026, au Grand Palais, se concentrent désormais sur la refonte de leurs processus.",
       "themes": [
         "ia"
       ],
@@ -345,16 +708,6 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/TeamViewer-headpic.jpg"
     },
     {
-      "title": "Handala revendique le piratage de prisons américaines",
-      "link": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/",
-      "date": "2026-12-07T11:52:22Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.",
-      "themes": [],
-      "image": "https://www.zataz.com/wp-content/uploads/Handala_prison_us.jpg"
-    },
-    {
       "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
       "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
       "date": "2026-12-07T11:39:40Z",
@@ -375,16 +728,6 @@
         "donnees"
       ],
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/nrg--energy-headpic.jpg"
-    },
-    {
-      "title": "GTA 6 sur PC, des domaines suspects imitent Rockstar",
-      "link": "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/",
-      "date": "2026-12-07T11:03:43Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges.",
-      "themes": [],
-      "image": "https://www.zataz.com/wp-content/uploads/gta6_pc_fraude.jpg"
     },
     {
       "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
@@ -411,42 +754,6 @@
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/AirFrance-Hero-2018.jpg"
     },
     {
-      "title": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
-      "link": "https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/",
-      "date": "2026-12-07T09:41:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Keystone est un projet open source qui se fait passer pour l'AI Key d'Ubiquiti et apporte l'IA locale à UniFi Protect, le tout gratuitement. Le post UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 doll…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/keystone-unifi-protect-ai-key-open-source.jpg"
-    },
-    {
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "date": "2026-12-07T09:34:17Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg"
-    },
-    {
-      "title": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
-      "link": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
-      "date": "2026-12-07T09:27:57Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://www.zataz.com/wp-content/uploads/Gironde_leak.jpg"
-    },
-    {
       "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
       "date": "2026-12-07T09:12:29Z",
@@ -458,51 +765,6 @@
         "systemes"
       ],
       "image": "https://cdn.overlord.media/microsoft_exchange_logo_faille_zero_day_owa_cve_2026_145693_efb7c0c86a.png"
-    },
-    {
-      "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
-      "link": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
-      "date": "2026-12-07T09:01:11Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Fortnite est jouable sous Linux en bêta grâce à Easy Anti-Cheat v2 : Secure Boot, TPM 2.0 et eBPF exigés, mais pas de compatibilité Steam Deck. Le post Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau a ét…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/fortnite-linux-easy-anti-cheat-v2.jpg"
-    },
-    {
-      "title": "Un pirate revendique 29 publications de données « made in France » !",
-      "link": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
-      "date": "2026-12-07T08:57:04Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.",
-      "themes": [],
-      "image": "https://www.zataz.com/wp-content/uploads/alduin_dls_leak.jpg"
-    },
-    {
-      "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
-      "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
-      "date": "2026-12-07T08:37:44Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir. Le post OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-3…",
-      "themes": [],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/openssh-ssh-keygen-ecdsa-p384.jpg"
-    },
-    {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "date": "2026-12-07T08:30:41Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/0_Microsoft_Exchange_Server.jpg"
     },
     {
       "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
@@ -547,16 +809,6 @@
       "summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement d…",
       "themes": [],
       "image": "https://cdn.overlord.media/standard_chartered_facade_suspension_services_bancaires_en_ligne_58fd070d2f.jpg"
-    },
-    {
-      "title": "Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027",
-      "link": "https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/",
-      "date": "2026-12-07T07:40:30Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées. Le post Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-q…",
-      "themes": [],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/lets-encrypt-certificats-post-quantiques.jpg"
     },
     {
       "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
@@ -666,55 +918,6 @@
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/hero-HPE-AntonioNeri-AMD-Helios.jpg"
     },
     {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "date": "2026-12-06T21:27:55Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "themes": [
-        "vulnerabilites",
-        "ia"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "date": "2026-12-06T21:01:30Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg"
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "date": "2026-12-06T18:36:49Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/principal.jpg"
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "date": "2026-12-06T17:23:14Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg"
-    },
-    {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
       "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "date": "2026-12-05T18:12:30Z",
@@ -737,18 +940,6 @@
         "ia"
       ],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png"
-    },
-    {
-      "title": "Opération Lotus, anatomie d’une fausse fuite de données",
-      "link": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
-      "date": "2026-12-05T12:28:06Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.zataz.com/wp-content/uploads/phipop_dataleak.jpg"
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -785,29 +976,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg"
     },
     {
-      "title": "BrixHub, trois mises en examen pour des données volées",
-      "link": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
-      "date": "2026-12-05T08:56:13Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
-      "themes": [],
-      "image": "https://www.zataz.com/wp-content/uploads/BrixHub_busted.jpg"
-    },
-    {
-      "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
-      "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
-      "date": "2026-12-05T07:00:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir. Le post Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause d…",
-      "themes": [
-        "reseau",
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/windows-11-explorateur-fichiers-lent.jpg"
-    },
-    {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
       "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
       "date": "2026-12-05T05:55:22Z",
@@ -816,18 +984,6 @@
       "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatori…",
       "themes": [],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png"
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "date": "2026-12-05T05:51:09Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
     },
     {
       "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
@@ -862,26 +1018,6 @@
       "image": "https://cdn.overlord.media/quantum_9af6b9d3a8.webp"
     },
     {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "date": "2026-12-04T16:16:11Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, sup…",
-      "themes": [],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
-    },
-    {
-      "title": "Cyber actualités ZATAZ de la semaine",
-      "link": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
-      "date": "2026-12-04T15:55:37Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
-      "themes": [],
-      "image": "https://www.zataz.com/wp-content/uploads/zataz_actus.jpg"
-    },
-    {
       "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
       "date": "2026-12-04T15:05:04Z",
@@ -890,28 +1026,6 @@
       "summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région. L'initiative vise à accompagner les quelque 1 700 établissements br…",
       "themes": [],
       "image": "https://cdn.overlord.media/tour_de_bretagne_nis2_bretagne_cyber_alliance_314c7c5e24.png"
-    },
-    {
-      "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
-      "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
-      "date": "2026-12-04T15:04:38Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux autorités de certification…",
-      "themes": [],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/chrome-certificats-tls-p-256.jpg"
-    },
-    {
-      "title": "Arke : l’alternative open source à l’Explorateur de Windows",
-      "link": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
-      "date": "2026-12-04T15:00:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke : l’alternative open source à l’Explorateur de Windows a été publié sur IT-Conne…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/Arke-gestionnaire-de-fichiers-open-source.jpg"
     },
     {
       "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
@@ -948,18 +1062,6 @@
       "image": "https://cdn.overlord.media/Perplexity_4febee537a.jpeg"
     },
     {
-      "title": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
-      "link": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/",
-      "date": "2026-12-04T12:34:07Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir. Le post Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, L…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/docker-vmm-nouveaute-docker-desktop.jpg"
-    },
-    {
       "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
       "link": "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels",
       "date": "2026-12-04T12:08:00Z",
@@ -972,28 +1074,6 @@
       "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/London-Westminster-Parliament-government-Patryk-Kosmider-adobe.jpg"
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "date": "2026-12-04T12:02:04Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has…",
-      "themes": [],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
-    },
-    {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "date": "2026-12-04T11:36:14Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
-    },
-    {
       "title": "Cyberhebdo du 4 décembre 2026 : de mal en pis",
       "link": "https://www.lemagit.fr/actualites/366655735/Cyberhebdo-du-4-decembre-2026-de-mal-en-pis",
       "date": "2026-12-04T11:16:00Z",
@@ -1002,18 +1082,6 @@
       "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
       "themes": [],
       "image": "https://www.lemagit.fr/rms/German/Hero-Threat--busro-09.jpg"
-    },
-    {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "date": "2026-12-04T11:01:47Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling t…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
     },
     {
       "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
@@ -1026,18 +1094,6 @@
         "ia"
       ],
       "image": "https://cdn.overlord.media/pexels_thales13_39589930_6c0897b3ae.jpg"
-    },
-    {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "date": "2026-12-04T07:26:58Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique i…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
     },
     {
       "title": "Le stockage objet évolue au service de l’IA",
@@ -1064,6 +1120,44 @@
       "image": ""
     },
     {
+      "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+      "date": "2026-12-04T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+      "date": "2026-12-04T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+      "date": "2026-12-04T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confi…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
       "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
       "date": "2026-12-04T00:00:00Z",
@@ -1073,6 +1167,55 @@
       "themes": [
         "vulnerabilites",
         "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+      "date": "2026-12-04T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de servi…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+      "date": "2026-12-04T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+      "date": "2026-12-04T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+      "date": "2026-12-04T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "themes": [
+        "vulnerabilites"
       ],
       "image": ""
     },
@@ -1134,63 +1277,14 @@
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Servers-admins_AdobeStock_493462146_hero.jpg"
     },
     {
-      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+      "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
       "date": "2026-12-03T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont acti…",
       "themes": [
         "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
-      "date": "2026-12-03T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
-      "date": "2026-12-03T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
-      "date": "2026-12-03T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
-      "date": "2026-12-03T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "themes": [
-        "vulnerabilites",
-        "reseau"
       ],
       "image": ""
     },
@@ -1207,12 +1301,12 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
       "date": "2026-12-03T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont acti…",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une…",
       "themes": [
         "vulnerabilites"
       ],
@@ -1231,14 +1325,63 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
       "date": "2026-12-03T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une…",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement…",
       "themes": [
         "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+      "date": "2026-12-03T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+      "date": "2026-12-03T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+      "date": "2026-12-03T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+      "date": "2026-12-03T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "themes": [
+        "vulnerabilites",
+        "reseau"
       ],
       "image": ""
     },
@@ -1267,113 +1410,6 @@
       "image": "https://www.lemagit.fr/visuals/German/Hero-Data-Protection-by-kasinv-Adobe-02.jpg"
     },
     {
-      "title": "Amazon Ergo : le géant du e-commerce revient dans la course au LLM",
-      "link": "https://www.lemagit.fr/actualites/366655369/Amazon-Ergo-le-geant-du-e-commerce-revient-dans-la-course-au-LLM",
-      "date": "2026-12-02T11:49:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Si Amazon ne fait pas mieux qu’OpenAI et Anthropic, à la manière de Microsoft, il entend proposer des modèles de son cru, suffisamment performants et ouverts pour ses besoins et ceux de ses clients. Reste qu’au vu de sa taille, Ergo restera…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/AI-ML-artificial-intelligence-machine-learning-brain-Elnur-Adobe.jpg"
-    },
-    {
-      "title": "Cloud de confiance : ServiceNow rejoint SAP et OpenText sur S3NS",
-      "link": "https://www.lemagit.fr/actualites/366655617/Cloud-de-confiance-ServiceNow-rejoint-SAP-et-OpenText-sur-S3NS",
-      "date": "2026-12-02T11:12:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Thales gérera l’offre sur son infrastructure SecNumCloud. Pour ServiceNow, il s’agit d’une continuité logique de son approche mixte – cloud et on prem – et de ses partenariats souverains en Allemagne.",
-      "themes": [],
-      "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/ServiceNow-Santa-Clara-office-Sundry-Photography-adobe.jpg"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
-      "date": "2026-12-02T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intég…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
-      "date": "2026-12-02T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécuri…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
-      "date": "2026-12-02T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-      "date": "2026-12-02T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-      "date": "2026-12-02T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
-      "date": "2026-12-02T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
-      "date": "2026-12-02T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des donn…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
       "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
       "date": "2026-12-02T00:00:00Z",
@@ -1384,40 +1420,6 @@
         "vulnerabilites"
       ],
       "image": ""
-    },
-    {
-      "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
-      "date": "2026-12-01T10:39:25Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de d…",
-      "themes": [],
-      "image": "https://cdn.overlord.media/Sans_titre_01_decembre_2026_a_09_56_18_1_1a0bfa7aa9.png"
-    },
-    {
-      "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
-      "date": "2026-12-01T09:49:16Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Clau…",
-      "themes": [
-        "reseau"
-      ],
-      "image": "https://cdn.overlord.media/Dario_Amodei_Anthropic_Tech_Crunch_Disrupt_2023_389710481e.jpg"
-    },
-    {
-      "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
-      "date": "2026-12-01T07:30:00Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs suc…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://cdn.overlord.media/cryptographie_cle_rsa_2048_bits_9109dc658c.png"
     },
     {
       "title": "Cybermalveillance.gouv.fr dévoile sa 4e étude sur la maturité cyber des collectivités et publie avec l’AMF, un memento sur la cybersécurité à destination des communes rurales. Les 2 entités appellent…",
@@ -1438,6 +1440,18 @@
       "summary": "Face à la multiplication des arnaques en ligne, les administrés ne savent pas toujours vers qui se tourner. Le 17Cyber, service public gratuit porté par la Police nationale, la Gendarmerie nationale et Cybermalveillance.gouv.fr, apporte une…",
       "themes": [],
       "image": "https://www.cybermalveillance.gouv.fr/medias/2024/01/Logo17Cyber.jpg"
+    },
+    {
+      "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+      "date": "2026-11-18T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
     }
   ]
 }
