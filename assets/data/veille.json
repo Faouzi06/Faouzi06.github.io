@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:45:34Z",
+  "updated": "2026-12-24T22:49:05Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -44,6 +44,125 @@
   ],
   "items": [
     {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-24T20:35:45Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "themes": [
+        "ia",
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg"
+    },
+    {
+      "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+      "date": "2026-12-24T18:19:58Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni l'ANTA…",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://cdn.overlord.media/logo_antai_traitement_automatise_infractions_8a45031a7f.png"
+    },
+    {
+      "title": "MaQuestionMedicale : une fuite de données revendiquée",
+      "link": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+      "date": "2026-12-24T16:33:58Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.zataz.com/wp-content/uploads/Mqm_titre.jpg"
+    },
+    {
+      "title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+      "link": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+      "date": "2026-12-24T16:12:01Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur ZATAZ.COM .",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.zataz.com/wp-content/uploads/Maty_leak-1.jpg"
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24T16:02:30Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-…",
+      "themes": [
+        "vulnerabilites",
+        "systemes",
+        "ia"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg"
+    },
+    {
+      "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
+      "link": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+      "date": "2026-12-24T15:46:14Z",
+      "source": "ZATAZ",
+      "lang": "fr",
+      "summary": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur ZATAZ.COM .",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.zataz.com/wp-content/uploads/amendes_antai_angel.jpg"
+    },
+    {
+      "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+      "date": "2026-12-24T15:21:41Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et Floa en France, ont é…",
+      "themes": [],
+      "image": "https://cdn.overlord.media/Sans_titre_27_novembre_2026_a_11_23_19_84d3b0be0b.png"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "date": "2026-12-24T14:09:37Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio…",
+      "themes": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "date": "2026-12-24T14:06:20Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For sever…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "2026-12-24T14:00:43Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg"
+    },
+    {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "date": "2026-12-24T13:02:50Z",
@@ -58,6 +177,18 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg"
     },
     {
+      "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+      "link": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+      "date": "2026-12-24T11:20:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Le spécialiste du stockage à large échelle propose une solution d’informatique confidentielle censée avant tout rassurer les fournisseurs de LLM souhaitant héberger leurs modèles chez les neoclouds. Les clients finaux, eux, devront être att…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Key-access-AdobeStock_280346470-hero.jpeg"
+    },
+    {
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
       "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "date": "2026-12-24T10:50:25Z",
@@ -70,6 +201,18 @@
         "systemes"
       ],
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg"
+    },
+    {
+      "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+      "link": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+      "date": "2026-12-24T10:09:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "L'agence experte en labellisation RSE lancera en janvier une certification qui distinguera les projets d'IA non pas pour ce qu’ils consomment, mais pour les progrès qu’ils permettent de réaliser dans les domaines sociétaux et environnementa…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/ComputerWeekly/Hero Images/IT-training-certification-fotalia.jpg"
     },
     {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
@@ -610,18 +753,6 @@
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/ccijp-cyberattaque-carte-de-presse-journalistes.jpg"
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "date": "2026-12-22T21:25:12Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg"
-    },
-    {
       "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
       "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
       "date": "2026-12-22T20:00:00Z",
@@ -654,53 +785,6 @@
         "ia"
       ],
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/licence-microsoft-365-copilot-credits.jpg"
-    },
-    {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "date": "2026-12-22T18:50:58Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "date": "2026-12-22T17:42:41Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organizat…",
-      "themes": [
-        "reseau",
-        "donnees"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "date": "2026-12-22T17:31:20Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) e…",
-      "themes": [],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "date": "2026-12-22T14:53:38Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep,…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
     },
     {
       "title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
@@ -990,40 +1074,6 @@
       "image": "https://www.zataz.com/wp-content/uploads/Fake_iphone2.jpg"
     },
     {
-      "title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
-      "link": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
-      "date": "2026-12-20T09:19:00Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur ZATAZ.COM .",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.zataz.com/wp-content/uploads/Toyota_leak.jpg"
-    },
-    {
-      "title": "Leboncoin : pourquoi changer votre mot de passe ?",
-      "link": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
-      "date": "2026-12-20T09:17:55Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
-      "themes": [],
-      "image": "https://www.zataz.com/wp-content/uploads/lebon_motdepasse.jpg"
-    },
-    {
-      "title": "Fuites de données : la NBA et la LNB dans le viseur",
-      "link": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
-      "date": "2026-12-20T08:54:02Z",
-      "source": "ZATAZ",
-      "lang": "fr",
-      "summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.zataz.com/wp-content/uploads/Basket_leak.jpg"
-    },
-    {
       "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
       "date": "2026-12-18T15:54:19Z",
@@ -1105,30 +1155,6 @@
       "image": "https://www.lemagit.fr/visuals/ComputerWeekly/Hero Images/Warsaw-hero-AdobeStock_97305358.jpg"
     },
     {
-      "title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
-      "link": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
-      "date": "2026-12-18T10:55:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de Nvidia, la startup optimise son architecture pour l’inférer sur un à hui…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Chat-roux_AdobeStock_166071721-hero.jpg"
-    },
-    {
-      "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-      "link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
-      "date": "2026-12-18T04:25:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-      "themes": [
-        "ia"
-      ],
-      "image": ""
-    },
-    {
       "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
       "date": "2026-12-17T16:53:48Z",
@@ -1192,37 +1218,12 @@
       "image": "https://cdn.overlord.media/sergeitokmakov_gavel_7233485_1920_fb61647c6f.jpg"
     },
     {
-      "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-      "date": "2026-12-17T10:55:11Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous su…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://cdn.overlord.media/php_correctifs_failles_critiques_securite_dda51d4a1d.jpg"
-    },
-    {
-      "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
-      "date": "2026-12-17T07:15:00Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays privilé…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": "https://cdn.overlord.media/Sans_titre_24_novembre_2026_a_22_48_07_40e0add1c1.png"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
-      "date": "2026-12-14T00:00:00Z",
+      "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+      "date": "2026-12-15T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+      "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1241,37 +1242,12 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-      "date": "2026-12-11T00:00:00Z",
+      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "date": "2026-12-14T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des d…",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1290,75 +1266,12 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifi…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
       "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
       "themes": [
         "vulnerabilites",
         "systemes"
@@ -1379,6 +1292,30 @@
       "image": ""
     },
     {
+      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des d…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifi…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
       "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
       "date": "2026-12-11T00:00:00Z",
@@ -1388,6 +1325,82 @@
       "themes": [
         "vulnerabilites",
         "reseau"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "themes": [
+        "vulnerabilites"
       ],
       "image": ""
     },
@@ -1404,19 +1417,6 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-      "date": "2026-12-10T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à dist…",
-      "themes": [
-        "vulnerabilites",
-        "reseau"
-      ],
-      "image": ""
-    },
-    {
       "title": "Lettres d’information",
       "link": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/lettres-d-information",
       "date": "2026-12-09T10:00:36Z",
@@ -1425,18 +1425,6 @@
       "summary": "Actualités, contenus et ressources thématiques pour vous sensibiliser aux risques numériques et aux bonnes pratiques associées, informations sur les cybermenaces… Retrouvez dans cette section les lettres d’informations de Cybermalveillance.…",
       "themes": [],
       "image": "https://www.cybermalveillance.gouv.fr/medias/2026/01/lettre-information.jpeg"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "date": "2026-12-09T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injec…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
     },
     {
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
@@ -1448,6 +1436,18 @@
       "themes": [
         "vulnerabilites",
         "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "date": "2026-12-09T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injec…",
+      "themes": [
+        "vulnerabilites"
       ],
       "image": ""
     },
