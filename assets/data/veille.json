@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:57:56Z",
+  "updated": "2026-12-24T13:45:34Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -9,7 +9,7 @@
     {
       "source": "Cybermalveillance",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "source": "LeMagIT",
@@ -43,6 +43,133 @@
     }
   ],
   "items": [
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "2026-12-24T13:02:50Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "themes": [
+        "vulnerabilites",
+        "systemes",
+        "ia"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "date": "2026-12-24T10:50:25Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "themes": [
+        "vulnerabilites",
+        "reseau",
+        "systemes"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "date": "2026-12-24T09:49:51Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-24T09:24:19Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involve…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-24T09:24:16Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg"
+    },
+    {
+      "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+      "date": "2026-12-24T08:00:00Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal configu…",
+      "themes": [
+        "systemes",
+        "ia"
+      ],
+      "image": "https://cdn.overlord.media/microsoft_agents_ia_cybercriminels_conversations_230318556f.png"
+    },
+    {
+      "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+      "link": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+      "date": "2026-12-24T06:33:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Selon le dernier Observatoire de conjoncture de Numeum et Xerfi, le ciel s'éclaircit pour les éditeurs français qui se sentent moins menacés par les agents IA, dont certains analystes pensaient qu’ils pouvaient les remplacer. Les gains de p…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/ComputerWeekly/Hero Images/Sea-Ocean-Fotolia.jpg"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "2026-12-24T06:32:03Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"
+    },
+    {
+      "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
+      "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
+      "date": "2026-12-24T06:00:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K. Le post Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec…",
+      "themes": [
+        "systemes"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/fond-ecran-windows-xp-bliss-windows-11.jpg"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "2026-12-24T05:48:28Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of acti…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg"
+    },
     {
       "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
       "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
@@ -564,42 +691,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
     },
     {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "date": "2026-12-22T16:32:08Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "themes": [
-        "systemes",
-        "ia"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg"
-    },
-    {
-      "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
-      "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
-      "date": "2026-12-22T16:15:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d…",
-      "themes": [
-        "vulnerabilites",
-        "reseau"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/faille-openwrt-uhttpd-routeur-root.jpg"
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "date": "2026-12-22T15:36:47Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "themes": [],
-      "image": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg"
-    },
-    {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "date": "2026-12-22T14:53:38Z",
@@ -642,41 +733,6 @@
       "summary": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments exam…",
       "themes": [],
       "image": "https://cdn.overlord.media/safepay_apple_logo_fuite_documents_ccd8cb06cb.jpg"
-    },
-    {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "date": "2026-12-22T12:17:34Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "themes": [],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "date": "2026-12-22T12:01:04Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and So…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "date": "2026-12-22T12:00:00Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research u…",
-      "themes": [
-        "vulnerabilites",
-        "ia"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg"
     },
     {
       "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
@@ -725,20 +781,6 @@
       "image": "https://cdn.overlord.media/pexels_sora_shimazaki_5935787_8cdc43bed8.jpg"
     },
     {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "date": "2026-12-22T08:51:20Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default al…",
-      "themes": [
-        "vulnerabilites",
-        "reseau",
-        "systemes"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg"
-    },
-    {
       "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens",
       "link": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens",
       "date": "2026-12-22T08:41:00Z",
@@ -747,16 +789,6 @@
       "summary": "Si la communauté scientifique est vent debout contre Anthropic, le fournisseur a quelques arguments pour convaincre ses clients d’utiliser Claude Opus et Sonnet 5.6. À commencer par une meilleure maîtrise des coûts.",
       "themes": [],
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Claude-Logo-Hero.png"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "date": "2026-12-22T07:33:08Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel…",
-      "themes": [],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg"
     },
     {
       "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
@@ -1135,16 +1167,6 @@
       "image": "https://cdn.overlord.media/i_tracing_agentic_voc_ia_agentique_vulnerabilites_31aa10ae0c.png"
     },
     {
-      "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
-      "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
-      "date": "2026-12-17T12:39:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
-      "themes": [],
-      "image": "https://www.lemagit.fr/visuals/German/Hero-Firewall-Zaleman-08.jpg"
-    },
-    {
       "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
       "date": "2026-12-17T12:30:00Z",
@@ -1195,20 +1217,6 @@
       "image": "https://cdn.overlord.media/Sans_titre_24_novembre_2026_a_22_48_07_40e0add1c1.png"
     },
     {
-      "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-      "date": "2026-12-17T07:00:00Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastruc…",
-      "themes": [
-        "vulnerabilites",
-        "reseau",
-        "ia"
-      ],
-      "image": "https://cdn.overlord.media/pexels_ann_hannes_45017_38486967_6455d177d5.jpg"
-    },
-    {
       "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
       "date": "2026-12-14T00:00:00Z",
@@ -1229,56 +1237,6 @@
       "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une…",
       "themes": [
         "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
       ],
       "image": ""
     },
@@ -1308,15 +1266,76 @@
       "image": ""
     },
     {
-      "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des d…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distan…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
       "themes": [
         "vulnerabilites",
-        "reseau"
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifi…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
       ],
       "image": ""
     },
@@ -1327,6 +1346,19 @@
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
       "themes": [
         "vulnerabilites",
         "systemes"
@@ -1347,49 +1379,25 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+      "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des d…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifi…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
+      "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
       "themes": [
         "vulnerabilites",
-        "systemes"
+        "reseau"
       ],
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distan…",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par…",
       "themes": [
         "vulnerabilites"
       ],
@@ -1419,6 +1427,18 @@
       "image": "https://www.cybermalveillance.gouv.fr/medias/2026/01/lettre-information.jpeg"
     },
     {
+      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "date": "2026-12-09T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injec…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "date": "2026-12-09T00:00:00Z",
@@ -1428,18 +1448,6 @@
       "themes": [
         "vulnerabilites",
         "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "date": "2026-12-09T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injec…",
-      "themes": [
-        "vulnerabilites"
       ],
       "image": ""
     },
