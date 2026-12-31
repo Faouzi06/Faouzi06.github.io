@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:25:59Z",
+  "updated": "2026-12-31T23:31:21Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -43,6 +43,115 @@
     }
   ],
   "items": [
+    {
+      "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
+      "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+      "date": "2026-12-31T23:00:28Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l'API, accès : que vaut l'IA d'Elon Musk face à Claude, GPT et Gemini ? Voici l'essentiel. Le post Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GP…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/grok-5-beta-ia-elon-musk.jpg"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "date": "2026-12-31T20:56:54Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg"
+    },
+    {
+      "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+      "link": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+      "date": "2026-12-31T19:35:54Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel. Le post GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sé…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/github-actions-faille-securite-perturbations.jpg"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "date": "2026-12-31T16:14:11Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "themes": [
+        "ia",
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg"
+    },
+    {
+      "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+      "link": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+      "date": "2026-12-31T16:03:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait. Le post Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/parcoursup-piratage-site-information.jpg"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "date": "2026-12-31T15:49:47Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg"
+    },
+    {
+      "title": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+      "link": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+      "date": "2026-12-31T15:24:39Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer. Le post TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le c…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/faille-tp-link-omada-cve-2026-126502.jpg"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "date": "2026-12-31T15:17:26Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the inciden…",
+      "themes": [
+        "vulnerabilites",
+        "reseau",
+        "donnees"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "date": "2026-12-31T14:45:30Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg"
+    },
     {
       "title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
@@ -99,6 +208,30 @@
       "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that co…",
       "themes": [],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg"
+    },
+    {
+      "title": "Agents IA en production : les trois grandes erreurs à éviter, selon OpenAI",
+      "link": "https://www.lemagit.fr/conseil/Agents-IA-en-production-les-trois-grandes-erreurs-a-eviter-selon-OpenAI",
+      "date": "2026-12-31T10:53:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Les conseils prodigués par un ingénieur appliqué chez OpenAI soulignent l’importance de la supervision humaine dans le maintien de boucles agentiques en production. Ainsi que le rapprochement inéluctable des techniques issues de l’ingénieri…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/German/article/Hero-AI-Agents-Thapana-Studio-Adobe-19.jpg"
+    },
+    {
+      "title": "Cybersécurité : comment l’IA a changé la donne en 2026",
+      "link": "https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026",
+      "date": "2026-12-31T10:14:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Les cyberattaques explosent avec l’IA agentique ; la sécurité primera, avec interruptions temporaires de services. Le prix à payer en attendant, au moins, de résorber la dette technique.",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/rms/onlineimages/ai_a194810146.jpg"
     },
     {
       "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
@@ -639,18 +772,6 @@
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/pyclishot-capture-terminal-linux.jpg"
     },
     {
-      "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
-      "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
-      "date": "2026-12-30T06:00:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le post ARTEX : des agents IA testent en masse les mots de passe volés par des infostea…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/artex-infostealers-mots-de-passe-voles.jpg"
-    },
-    {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "date": "2026-12-30T05:18:45Z",
@@ -662,19 +783,6 @@
         "donnees"
       ],
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
-    },
-    {
-      "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-      "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-      "date": "2026-12-30T05:00:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/faille-qemu-proxmox-cve-2026-137688.jpg"
     },
     {
       "title": "Stockage : Swarmfile partage des fichiers géants sans téléchargement",
@@ -765,33 +873,6 @@
       "image": "https://www.zataz.com/wp-content/uploads/voided.jpg"
     },
     {
-      "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
-      "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
-      "date": "2026-12-29T23:32:53Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automat…",
-      "themes": [
-        "vulnerabilites",
-        "ia"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/papercut-failles-cve-2026-160619.jpg"
-    },
-    {
-      "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
-      "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
-      "date": "2026-12-29T22:00:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués p…",
-      "themes": [
-        "vulnerabilites",
-        "reseau",
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/faille-bunkerbuster-linux-cve-2026-157642.jpg"
-    },
-    {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "date": "2026-12-29T20:36:45Z",
@@ -852,16 +933,6 @@
       "image": "https://www.zataz.com/wp-content/uploads/Akatsuki_luna.jpg"
     },
     {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "date": "2026-12-29T16:32:43Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "themes": [],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg"
-    },
-    {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "date": "2026-12-29T16:11:48Z",
@@ -909,19 +980,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg"
     },
     {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "date": "2026-12-29T15:00:16Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "themes": [
-        "ia",
-        "donnees"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg"
-    },
-    {
       "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
       "date": "2026-12-29T14:56:49Z",
@@ -942,16 +1000,6 @@
         "vulnerabilites"
       ],
       "image": "https://cdn.overlord.media/ansible_galaxy_hors_ligne_registre_e9e0c30f1e.png"
-    },
-    {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "date": "2026-12-29T14:43:10Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "themes": [],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/anthropic.jpg"
     },
     {
       "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
@@ -1001,18 +1049,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg"
     },
     {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "date": "2026-12-29T12:28:42Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg"
-    },
-    {
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "date": "2026-12-29T12:15:11Z",
@@ -1035,18 +1071,6 @@
         "ia"
       ],
       "image": "https://cdn.overlord.media/jeanne_heure_capgemini_invent_cybersecurite_56667c8ad0.png"
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "date": "2026-12-29T12:03:05Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Em…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg"
     },
     {
       "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
@@ -1185,26 +1209,16 @@
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/hero-CorbenicAI.jpg"
     },
     {
-      "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
-      "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
-      "date": "2026-12-23T11:47:00Z",
-      "source": "LeMagIT",
+      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "CERT-FR",
       "lang": "fr",
-      "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
-      "themes": [],
-      "image": "https://www.lemagit.fr/visuals/German/article/Hero-Cyber-resilience-InfiniteFlow-III-13.jpg"
-    },
-    {
-      "title": "Comment Back Market analyse l’empreinte environnementale de l’IA",
-      "link": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
-      "date": "2026-12-23T11:24:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du village ». À défaut de certitudes absolues, la société a désormais un cad…",
+      "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre c…",
       "themes": [
-        "ia"
+        "vulnerabilites"
       ],
-      "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/green-IT-environment-heart-weerapat1003-adobe.jpg"
+      "image": ""
     },
     {
       "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
@@ -1213,18 +1227,6 @@
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-      "date": "2026-12-17T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre c…",
       "themes": [
         "vulnerabilites"
       ],
@@ -1303,24 +1305,24 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
-      "date": "2026-12-14T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
       "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
       "date": "2026-12-14T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1339,12 +1341,37 @@
       "image": ""
     },
     {
+      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
       "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
       "themes": [
         "vulnerabilites",
         "systemes"
@@ -1383,31 +1410,6 @@
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
       "themes": [
         "vulnerabilites",
         "systemes"
