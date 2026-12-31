@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:10:37Z",
+  "updated": "2026-12-31T14:25:59Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -43,6 +43,185 @@
     }
   ],
   "items": [
+    {
+      "title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+      "date": "2026-12-31T14:15:00Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "WhatsApp déconnecte déjà les utilisateurs dont les comptes présentent des signes de compromission. À partir de janvier 2027, l'accès à la messagerie de Meta dépendra également du niveau de sécurité d'iOS. Cette mesure pourrait contraindre l…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://cdn.overlord.media/whatsapp_blocage_iphone_ios_vulnerable_8757d41462.png"
+    },
+    {
+      "title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+      "date": "2026-12-31T13:15:00Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Une vulnérabilité dans le pilote de pavé tactile de plusieurs générations de PC portables Asus permet une élévation de privilèges sous Windows. Après avoir préconisé l'abandon des machines concernées, le constructeur recommande désormais de…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://cdn.overlord.media/asus_faille_pilote_pave_tactile_cve_2026_137719_1f4af939fb.jpg"
+    },
+    {
+      "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+      "date": "2026-12-31T12:45:00Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Des découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle conduisent Washington à accélérer la transition vers la cryptographie post-quantique. Les autorités fédérales préconisent des mesures immédi…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://cdn.overlord.media/cryptographie_post_quantique_nsa_securite_57684c3fd8.jpg"
+    },
+    {
+      "title": "Cryptographie post-quantique : Thales anticipe trois à quatre ans de renouvellement des HSM",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm",
+      "date": "2026-12-31T12:01:20Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Les établissements bancaires, les opérateurs de télécommunications et les gestionnaires d'infrastructures critiques vont renouveler progressivement leurs équipements cryptographiques, prévoit Thales. La prise en charge des nouveaux algorith…",
+      "themes": [],
+      "image": "https://cdn.overlord.media/thales_hsm_cryptographie_post_quantique_4dc9db22ae.png"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "date": "2026-12-31T11:54:01Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that co…",
+      "themes": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg"
+    },
+    {
+      "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+      "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+      "date": "2026-12-31T09:00:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/faille-unifi-os-cve-2026-162357.jpg"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "date": "2026-12-31T08:51:31Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reute…",
+      "themes": [
+        "ia",
+        "donnees"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "date": "2026-12-31T08:48:35Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, cit…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg"
+    },
+    {
+      "title": "Salaires : combien a rapporté l’IA en 2026 ?",
+      "link": "https://www.lemagit.fr/actualites/366656252/Salaires-combien-a-rapporte-lIA-en-2026",
+      "date": "2026-12-31T08:48:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Cette année, les salaires de l’IA n’ont pas progressé uniformément. Loin de là. Plusieurs baromètres montrent un marché qui paie l’industrialisation plus que la nouveauté. L’IT dans son ensemble se contente, elle, de hausses modestes.",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/German/article/Hero-money-saving-Nana_studio-AdobeStock_334756631.jpg"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "date": "2026-12-31T08:34:19Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchan…",
+      "themes": [
+        "reseau"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
+    },
+    {
+      "title": "Puces IA : Broadcom et OCI s’adonnent aussi aux financements circulaires",
+      "link": "https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires",
+      "date": "2026-12-31T08:23:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "Broadcom prêtera 15,7 milliards de dollars à l’hyperscaler d’Oracle pour qu’il puisse lui acheter les puces Jalapeño qu’OpenAI lui avait commandées. Une pratique hasardeuse qui a failli coûter son poste au patron de Nvidia.",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/hero-OpenAIJalapeno.jpg"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "date": "2026-12-31T08:15:23Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Document_triggers_terminal.jpg"
+    },
+    {
+      "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+      "date": "2026-12-31T08:07:28Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "Présent depuis plus d'un quart de siècle dans la bibliothèque GNU C, un défaut de filtrage d'une variable d'environnement expose plusieurs distributions Linux à une élévation de privilèges. Un chercheur de Wakefield a publié un code d'explo…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": "https://cdn.overlord.media/linux_faille_glibc_cve_2026_136270_ffee1d7402.jpg"
+    },
+    {
+      "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+      "date": "2026-12-31T07:45:00Z",
+      "source": "Le Monde Informatique",
+      "lang": "fr",
+      "summary": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de modèles ou de données clients n'a été relevé, d'après une source proche…",
+      "themes": [],
+      "image": "https://cdn.overlord.media/anthropic_claude_tentatives_intrusion_jpg_ded3ed0548.png"
+    },
+    {
+      "title": "Stockage : le Fibre Channel se met au RDMA pour rester dans la course",
+      "link": "https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course",
+      "date": "2026-12-31T06:49:00Z",
+      "source": "LeMagIT",
+      "lang": "fr",
+      "summary": "La nouvelle norme FC-RDMA doit permettre de réutiliser les baies de stockage de type FC dans les projets d’IA qui, sinon, auraient nécessité l’achat de nouvelles baies équipées de contrôleurs Nvidia. Arrive aussi un FC-NVMe-3 plus compétiti…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Hero-HPEAlletra9000.jpg"
+    },
     {
       "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
       "link": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
@@ -613,18 +792,6 @@
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/faille-bunkerbuster-linux-cve-2026-157642.jpg"
     },
     {
-      "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
-      "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
-      "date": "2026-12-29T20:48:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/glpi-failles-exploitees-cisa-cve-2026-52728.jpg"
-    },
-    {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "date": "2026-12-29T20:36:45Z",
@@ -892,16 +1059,6 @@
       "image": "https://cdn.overlord.media/Sans_titre_28_decembre_2026_a_15_43_29_4_6a54a63c5e.png"
     },
     {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "date": "2026-12-29T10:56:50Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "themes": [],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/Microsoft-Defender.jpg"
-    },
-    {
       "title": "Développer avec des agents d’IA : sept niveaux de maturité",
       "link": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
       "date": "2026-12-29T10:04:00Z",
@@ -946,58 +1103,6 @@
       "image": "https://cdn.overlord.media/satya_nadella_pdg_microsoft_agents_ia_3db5eefdf6.png"
     },
     {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "date": "2026-12-29T07:50:25Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of m…",
-      "themes": [
-        "vulnerabilites",
-        "ia"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "date": "2026-12-29T04:18:04Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterda…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "date": "2026-12-29T04:07:44Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by T…",
-      "themes": [
-        "reseau",
-        "systemes",
-        "donnees"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "date": "2026-12-29T03:48:40Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for…",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg"
-    },
-    {
       "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
       "date": "2026-12-28T15:18:04Z",
@@ -1006,42 +1111,6 @@
       "summary": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données, avec un compte à rebo…",
       "themes": [],
       "image": "https://cdn.overlord.media/images_6_f6e6524972.jpeg"
-    },
-    {
-      "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
-      "date": "2026-12-28T14:32:02Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les menace…",
-      "themes": [
-        "vulnerabilites",
-        "systemes",
-        "ia"
-      ],
-      "image": "https://cdn.overlord.media/papercut_ng_tableau_de_bord_administration_90bf8d8c37.png"
-    },
-    {
-      "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
-      "date": "2026-12-28T14:27:14Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
-      "themes": [],
-      "image": "https://cdn.overlord.media/images_5_309ef3a4ba.jpeg"
-    },
-    {
-      "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
-      "date": "2026-12-28T14:12:00Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à l'inter…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://cdn.overlord.media/pexels_ann_hannes_45017_38486957_3604771878.jpg"
     },
     {
       "title": "2026, l’année des véritables débuts de l’inférence locale",
@@ -1056,18 +1125,6 @@
       "image": "https://www.lemagit.fr/visuals/German/article/Hero-AI-Agents-krungchingpixs-Adobe-05.jpg"
     },
     {
-      "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
-      "date": "2026-12-28T10:33:47Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://cdn.overlord.media/images_4_d75f18cc16.jpeg"
-    },
-    {
       "title": "SecNumCloud : France 2030 met 75 millions € pour développer les services d’IA « de confiance »",
       "link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
       "date": "2026-12-28T08:55:00Z",
@@ -1078,30 +1135,6 @@
         "ia"
       ],
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/cybersecurite_France_AdobeStock_226588321.jpeg"
-    },
-    {
-      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
-      "date": "2026-12-25T15:27:38Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'a…",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://cdn.overlord.media/cyberattaques_noel_clavier_rouge_code_vert_4e9ad1f005.jpg"
-    },
-    {
-      "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
-      "date": "2026-12-24T18:19:58Z",
-      "source": "Le Monde Informatique",
-      "lang": "fr",
-      "summary": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni l'ANTA…",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://cdn.overlord.media/logo_antai_traitement_automatise_infractions_8a45031a7f.png"
     },
     {
       "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
@@ -1174,42 +1207,12 @@
       "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/green-IT-environment-heart-weerapat1003-adobe.jpg"
     },
     {
-      "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
-      "link": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
-      "date": "2026-12-23T03:57:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Acheter du cloud OUTSCALE via la marketplace d’AWS ne pose pas de problème de principe au regard du CLOUD Act, estime l’avocat Marc Schuler (Taylor Wessing). Mais les données de facturation et la dépendance au compte AWS méritent l’attentio…",
-      "themes": [],
-      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Cloud-blue-AdobeStock_253306630_Shutter2U_cloud_hero.jpg"
-    },
-    {
-      "title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS",
-      "link": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS",
-      "date": "2026-12-22T13:21:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "Pour étendre l’accès à ses instances qualifiées SecNumCloud, la filiale cloud de Dassault Systèmes s’associe à AWS pour les vendre depuis la fameuse Marketplace. OUTSCALE assure qu’AWS n’aura aucun accès technique à ses data centers, mais l…",
-      "themes": [],
-      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/USAvsEU-Europe.jpeg"
-    },
-    {
-      "title": "SAP rachète le Français Pigment pour en faire sa future plateforme de planification de référence",
-      "link": "https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference",
-      "date": "2026-12-22T10:27:00Z",
-      "source": "LeMagIT",
-      "lang": "fr",
-      "summary": "SAP est entré en négociations exclusives pour racheter le Français Pigment. SAP Analytics Cloud et Integrated Business Planning resteront « centraux » dans l’offre de l’éditeur allemand, mais SAP évoque déjà un chemin de migration.",
-      "themes": [],
-      "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Germany_France_Europe_AdobeStock_258867338.jpg"
-    },
-    {
-      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
       "date": "2026-12-17T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1222,6 +1225,18 @@
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre c…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des don…",
       "themes": [
         "vulnerabilites"
       ],
@@ -1241,24 +1256,12 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
       "date": "2026-12-17T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des don…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
-      "date": "2026-12-17T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
       "themes": [
         "vulnerabilites"
       ],
@@ -1324,40 +1327,14 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par…",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "themes": [
         "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
       ],
       "image": ""
     },
@@ -1375,14 +1352,40 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par…",
       "themes": [
         "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
       ],
       "image": ""
     },
@@ -1399,12 +1402,12 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
       "themes": [
         "vulnerabilites",
         "systemes"
