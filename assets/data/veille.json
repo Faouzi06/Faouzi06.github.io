@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:45:09Z",
+  "updated": "2027-01-01T19:46:56Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -43,6 +43,101 @@
     }
   ],
   "items": [
+    {
+      "title": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+      "link": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
+      "date": "2027-01-01T15:32:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Le kit d0wnp0ur vise les iPhone sous iOS 27.0 à 27.2.1 pour voler les cookies de Safari. Versions à installer, sessions à fermer : voici l'essentiel à savoir. Le post d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2027/01/d0wnp0ur-kit-exploitation-ios-27-iphone.jpg"
+    },
+    {
+      "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
+      "link": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/",
+      "date": "2027-01-01T14:46:15Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés. Le post Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans…",
+      "themes": [
+        "ia"
+      ],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2027/01/nuclei-templates-agents-ia-projectdiscovery.jpg"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "date": "2027-01-01T13:31:39Z",
+      "source": "BleepingComputer",
+      "lang": "en",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/apple-raining.jpg"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "date": "2027-01-01T11:30:00Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. A…",
+      "themes": [
+        "vulnerabilites",
+        "ia"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "date": "2027-01-01T11:20:28Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted…",
+      "themes": [
+        "vulnerabilites",
+        "ia"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "date": "2027-01-01T10:32:44Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently d…",
+      "themes": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "date": "2027-01-01T07:02:29Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-ten…",
+      "themes": [
+        "vulnerabilites",
+        "donnees"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "date": "2027-01-01T06:54:38Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
+      "themes": [
+        "donnees"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg"
+    },
     {
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
       "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -593,18 +688,6 @@
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/assemblee-nationale-piratage-site-0xruby.jpg"
     },
     {
-      "title": "Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
-      "link": "https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/",
-      "date": "2026-12-30T14:00:45Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "GoDeal24 a lancé une vente flash : des promos sur les tarifs des licences Windows 11, Office 2021, Office 2024 et Windows Server 2025. Le post Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€ a été publié s…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/10/bon-plan-godeal24-offres-nouvel-an-2027.jpg"
-    },
-    {
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "date": "2026-12-30T13:58:29Z",
@@ -786,19 +869,6 @@
       "image": "https://www.zataz.com/wp-content/uploads/Ass_n.jpg"
     },
     {
-      "title": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
-      "link": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
-      "date": "2026-12-30T07:30:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes. Le post pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux a été…",
-      "themes": [
-        "reseau",
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/pyclishot-capture-terminal-linux.jpg"
-    },
-    {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "date": "2026-12-30T05:18:45Z",
@@ -820,18 +890,6 @@
       "summary": "Le système de la startup britannique permet à différents sites de production d’éditer les mêmes fichiers lourds, en chargeant sur le poste de chaque collaborateur seulement les fragments qui les intéressent. Il abolit les temps de transfert…",
       "themes": [],
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/Cybersecurity_search_AdobeStock_1884692525-hero.jpg"
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "date": "2026-12-30T02:38:42Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, th…",
-      "themes": [
-        "donnees"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg"
     },
     {
       "title": "Guerre des forums pirates : DarkForums pris pour cible",
@@ -913,19 +971,6 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg"
     },
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "date": "2026-12-29T19:17:32Z",
-      "source": "BleepingComputer",
-      "lang": "en",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "themes": [
-        "vulnerabilites",
-        "ia"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/hacker-box.jpg"
-    },
-    {
       "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
       "link": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
       "date": "2026-12-29T18:39:22Z",
@@ -960,30 +1005,6 @@
       "image": "https://www.zataz.com/wp-content/uploads/Akatsuki_luna.jpg"
     },
     {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "date": "2026-12-29T16:11:48Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December…",
-      "themes": [
-        "vulnerabilites",
-        "ia",
-        "donnees"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "date": "2026-12-29T16:11:45Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelli…",
-      "themes": [],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg"
-    },
-    {
       "title": "Google confirme le vol de code de deux modèles Gemini 4",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
       "date": "2026-12-29T16:07:58Z",
@@ -992,19 +1013,6 @@
       "summary": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise pas si les poids des d…",
       "themes": [],
       "image": "https://cdn.overlord.media/google_gemini_4_hydrogen_carbon_vol_code_de3020009f.png"
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "date": "2026-12-29T16:07:53Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admi…",
-      "themes": [
-        "reseau",
-        "systemes"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg"
     },
     {
       "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
@@ -1049,19 +1057,6 @@
       "summary": "Disposer d’un contrat de rétention avec une entreprise spécialiste de la réponse à incident n’implique pas nécessairement de pouvoir compter sur elle immédiatement. Une situation qu’il faut anticiper.",
       "themes": [],
       "image": "https://www.lemagit.fr/visuals/ComputerWeekly/HeroImages/mental-health-anxiety-panic-terovesalainen-adobe.jpg"
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "date": "2026-12-29T12:46:39Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster…",
-      "themes": [
-        "reseau",
-        "systemes"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
     },
     {
       "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
@@ -1212,26 +1207,12 @@
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/hero-CorbenicAI.jpg"
     },
     {
-      "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
       "date": "2026-12-17T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FT…",
-      "themes": [
-        "vulnerabilites",
-        "reseau",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-      "date": "2026-12-17T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre c…",
+      "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des don…",
       "themes": [
         "vulnerabilites"
       ],
@@ -1250,12 +1231,24 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
       "date": "2026-12-17T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des don…",
+      "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre c…",
       "themes": [
         "vulnerabilites"
       ],
@@ -1275,14 +1268,16 @@
       "image": ""
     },
     {
-      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
       "date": "2026-12-17T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FT…",
       "themes": [
-        "vulnerabilites"
+        "vulnerabilites",
+        "reseau",
+        "systemes"
       ],
       "image": ""
     },
@@ -1346,24 +1341,12 @@
       "image": ""
     },
     {
-      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
       "date": "2026-12-11T00:00:00Z",
       "source": "CERT-FR",
       "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
       "themes": [
         "vulnerabilites",
         "systemes"
@@ -1377,19 +1360,6 @@
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
-      ],
-      "image": ""
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
       "themes": [
         "vulnerabilites",
         "systemes"
@@ -1428,6 +1398,31 @@
       "source": "CERT-FR",
       "lang": "fr",
       "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
+      "themes": [
+        "vulnerabilites",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "themes": [
         "vulnerabilites"
       ],
