@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:31:21Z",
+  "updated": "2027-01-01T06:45:09Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -43,6 +43,33 @@
     }
   ],
   "items": [
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "date": "2027-01-01T05:47:13Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score:…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "date": "2027-01-01T02:03:26Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make di…",
+      "themes": [
+        "rancongiciels",
+        "reseau",
+        "ia",
+        "donnees"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg"
+    },
     {
       "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
       "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
@@ -1037,30 +1064,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "date": "2026-12-29T12:31:15Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by t…",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg"
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "date": "2026-12-29T12:15:11Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, d…",
-      "themes": [
-        "ia"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg"
-    },
-    {
       "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
       "date": "2026-12-29T12:10:15Z",
@@ -1209,6 +1212,20 @@
       "image": "https://www.lemagit.fr/visuals/LeMagIT/hero_article/hero-CorbenicAI.jpg"
     },
     {
+      "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FT…",
+      "themes": [
+        "vulnerabilites",
+        "reseau",
+        "systemes"
+      ],
+      "image": ""
+    },
+    {
       "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
       "date": "2026-12-17T00:00:00Z",
@@ -1341,18 +1358,6 @@
       "image": ""
     },
     {
-      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
-      "date": "2026-12-11T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "themes": [
-        "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
       "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
       "date": "2026-12-11T00:00:00Z",
@@ -1417,6 +1422,18 @@
       "image": ""
     },
     {
+      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "CERT-FR",
+      "lang": "fr",
+      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": ""
+    },
+    {
       "title": "Lettres d’information",
       "link": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/lettres-d-information",
       "date": "2026-12-09T10:00:36Z",
@@ -1435,19 +1452,6 @@
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injec…",
       "themes": [
         "vulnerabilites"
-      ],
-      "image": ""
-    },
-    {
-      "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-      "date": "2026-12-09T00:00:00Z",
-      "source": "CERT-FR",
-      "lang": "fr",
-      "summary": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance…",
-      "themes": [
-        "vulnerabilites",
-        "systemes"
       ],
       "image": ""
     }
