@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:46:56Z",
+  "updated": "2027-01-02T06:00:19Z",
   "sources": [
     {
       "source": "CERT-FR",
@@ -43,6 +43,48 @@
     }
   ],
   "items": [
+    {
+      "title": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+      "link": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+      "date": "2027-01-02T06:00:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger. Le post Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID expos…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2027/01/foxit-cyberattaque-esign-entra-id.jpg"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "date": "2027-01-02T01:52:58Z",
+      "source": "The Hacker News",
+      "lang": "en",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed…",
+      "themes": [
+        "vulnerabilites"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg"
+    },
+    {
+      "title": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
+      "link": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/",
+      "date": "2027-01-01T23:15:00Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "Anthropic a transmis à Sift les titres des conversations Claude de juin 2024 à décembre 2026. Données, services concernés : voici ce qu'il faut savoir. Le post Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2027/01/claude-titres-conversations-sift.jpg"
+    },
+    {
+      "title": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+      "link": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
+      "date": "2027-01-01T22:13:44Z",
+      "source": "IT-Connect",
+      "lang": "fr",
+      "summary": "La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel. Le post Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés…",
+      "themes": [],
+      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2027/01/caisse-epargne-ipaidthat-iban-exposes.jpg"
+    },
     {
       "title": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
       "link": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
@@ -586,28 +628,6 @@
       "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/malware-p7-iphone-logos-nike-facebook.jpg"
     },
     {
-      "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
-      "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
-      "date": "2026-12-30T20:57:00Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir. Le post La fondation Apache piratée à cause d’une démo en ligne avec un accès admini…",
-      "themes": [],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/fondation-apache-piratage-demo-syncope.jpg"
-    },
-    {
-      "title": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
-      "link": "https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/",
-      "date": "2026-12-30T20:02:39Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Le support de Microsoft a-t-il utilisé un crack ? Un client affirme que son Windows 11 Pro a été activé avec MAS, l'outil de Massgrave. Voici ce que l'on sait. Le post Windows 11 : un technicien du support Microsoft aurait utilisé un crack…",
-      "themes": [
-        "systemes"
-      ],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/support-microsoft-crack-windows-11.jpg"
-    },
-    {
       "title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
       "date": "2026-12-30T16:51:11Z",
@@ -676,16 +696,6 @@
         "ia"
       ],
       "image": "https://cdn.overlord.media/microsoft_defender_xdr_sochealth_siege_255cfbd6ea.jpg"
-    },
-    {
-      "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-      "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
-      "date": "2026-12-30T14:12:24Z",
-      "source": "IT-Connect",
-      "lang": "fr",
-      "summary": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque. Le post Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en…",
-      "themes": [],
-      "image": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/assemblee-nationale-piratage-site-0xruby.jpg"
     },
     {
       "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -867,19 +877,6 @@
       "summary": "Cyberattaque contre l’Assemblée nationale : un défaçage interroge sur un possible lien avec le piratage du cadastre. Cet article Cyberattaque : le site de l’Assemblée nationale défiguré est apparu en premier sur ZATAZ.COM .",
       "themes": [],
       "image": "https://www.zataz.com/wp-content/uploads/Ass_n.jpg"
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "date": "2026-12-30T05:18:45Z",
-      "source": "The Hacker News",
-      "lang": "en",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citin…",
-      "themes": [
-        "vulnerabilites",
-        "donnees"
-      ],
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
     },
     {
       "title": "Stockage : Swarmfile partage des fichiers géants sans téléchargement",
